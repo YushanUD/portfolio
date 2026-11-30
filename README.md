@@ -1,4 +1,4 @@
-# Hi, I'm Demo 👋
+# Hi, I'm Demo
 
 **Business Analytics student · Future data analyst**
 
