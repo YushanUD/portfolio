@@ -11,3 +11,5 @@
 **Why it matters:** The company can call these customers first and fix their problems before they cancel.
 
 **Tools:** Python, pandas, scikit-learn
+
+[See my full notebook](https://github.com/YushanUD/portfolio/blob/main/projects/Decision_Tree_SOLUTIONS-old.ipynb)
